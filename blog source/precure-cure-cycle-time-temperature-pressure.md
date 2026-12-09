@@ -17,8 +17,8 @@
 | Cushion gum = thin uncured rubber layer bonding tread to casing; envelope + vacuum via valve; autoclave supplies heat & pressure while preserving vacuum on each tire | FleetOwner, "Fleets Explained: How commercial tire retreading works" (fleetowner.com/fleets-explained/article/55410368) |
 | Chamber listings ~95–120°C; 8-tire precure chamber 2.6–3 h | rubbermachinary.com product listing "8 Tyres Retreading Line Multi Functional Precure Chamber" |
 | Moldless vulcanization 95–115°C | Melion "Tire Retreading Machine Electric Curing Chamber" product page |
-| ~127°C curing temperature (117–137°C in other embodiments); 15–25 min ramp; ~90–100 psia | USPTO patent "System and method for tire retreading" (US 10,744,732) |
-| 70–100°C for 3–4 h claimed process | U.S. patent "Method for retreading tires" (US 5,055,148) per search extract |
+| ~127°C curing temperature (117–137°C in other embodiments); 15–25 min ramp; ~90–100 psia | A USPTO retreading patent returned in search (candidates: US 10,744,732 "System and method for tire retreading" / US 7,604,760 "Automatic pressure and temperature control…"); search extract did not pin which. Post says "a U.S. retreading patent" |
+| 70–100°C for 3–4 h claimed process | A U.S. retreading patent per search extract (patent number not pinned; returned alongside US 5,055,148 and CA1333268C). Post says "another patent" |
 | Cure time depends on tread thickness and cushion composition | Process review cited in search extract (100–141°C / ≥0.3 MPa review) |
 | CV tires need longer cycles than LCV/passenger | Unirub, "Retreading process – precured process" |
 | Pressure applied after predetermined time and temperature, to seal tread edges first; non-uniform cushion gum temperature → non-uniform thickness | US 5,151,148 and EP 0 399 942 B1 (Google Patents) |
