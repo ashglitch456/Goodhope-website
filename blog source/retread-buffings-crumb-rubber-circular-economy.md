@@ -4,7 +4,7 @@
 - Pillar: B (economics/authority: sustainability/circular economy)
 - Published: 2026-12-19
 - Stacked on: PR #152 (`blog/retread-turnaround-spare-tire-inventory`), which is stacked on #151 → #150.
-- Hero: **TEMPORARY.** Existing site photo `buffing-machine-real.jpg` (product shot). Canva `generate-image` failed this run with the `jobId` schema error; Adobe Stock was not re-tried (one-attempt rule; it returned 0 hits earlier this run).
+- Hero: **TEMPORARY.** Existing site photo `buffing-machine-real.jpg` (product shot). Canva `generate-image` failed for this post with the `jobId` schema error (3rd failure this run); Adobe Stock was not re-tried (one-attempt rule; it returned 0 hits earlier this run).
 
 ## Duplicate check
 No post in `blog/` and no open PR mentions "buffings". The combustible-dust, buffing/rasping, scrap-tire-numbers and LCA posts are adjacent and linked.
